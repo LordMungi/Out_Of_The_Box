@@ -1,6 +1,26 @@
 # Changelog
 
-## [1.0.0] - 2026-11-24
+## [0.12.0] - 2026-12-01
+
+### New
+
+- Christmas lights.
+- Clothes in the drawers.
+- Fire visual effect.
+- Bookshelf prefab for the library level.
+
+### Changes
+
+- Missing textures added to the library.
+- Fire visual effect adjusted.
+
+### Bug Fixes
+
+- Robot position.
+- Pushable colliders fixed and extended so pushables cannot go out of bounds.
+- Window rail objects colliders.
+
+## [0.11.0] - 2026-11-26
 
 ### New
 
