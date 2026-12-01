@@ -4,6 +4,7 @@ using UnityEngine;
 public class PushableObject : MonoBehaviour
 {
     private Rigidbody _body;
+    private Collider _collider;
     private MeshFilter _mesh;
 
     private Vector3 _meshCenter;
@@ -12,13 +13,7 @@ public class PushableObject : MonoBehaviour
     private LayerMask _minusPlayerLayer;
 
     private Plane _plane;
-    private bool _hasCollided;
 
-    public bool HasCollided
-    {
-        get { return _hasCollided; }
-        set { _hasCollided = value; }
-    }
     public Plane Plane { get { return _plane; } set { } }
     public Direction currentDirection;
 
@@ -33,13 +28,14 @@ public class PushableObject : MonoBehaviour
     private void Awake()
     {
         _body = GetComponent<Rigidbody>();
+        _collider = GetComponent<Collider>();
         _mesh = GetComponent<MeshFilter>();
         _minusPlayerLayer = ~LayerMask.GetMask("Player", "Area");
 
         _meshCenter = _mesh.sharedMesh.bounds.center;
         _meshSize = _mesh.sharedMesh.bounds.size;
-
-        _hasCollided = false;
+        
+        _collider.includeLayers = LayerMask.GetMask("Pushable");
     }
 
     public void Grab()
@@ -59,9 +55,6 @@ public class PushableObject : MonoBehaviour
 
     public bool CanMove(Vector2 delta)
     {
-        if (_hasCollided)
-            return false;
-
         Vector3 delta3 = new Vector3(delta.x, 0, delta.y);
         return !Physics.BoxCast(transform.TransformPoint(_meshCenter), Vector3.Scale(_meshSize, transform.lossyScale) / 2f, delta3.normalized, transform.rotation, delta3.magnitude, _minusPlayerLayer);
     }
