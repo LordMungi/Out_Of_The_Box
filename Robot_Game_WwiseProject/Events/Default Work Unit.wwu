@@ -179,6 +179,19 @@
 						<Property Name="Color" Type="int16" Value="19"/>
 						<Property Name="OverrideColor" Type="bool" Value="True"/>
 					</PropertyList>
+					<ChildrenList>
+						<Event Name="Intro1Draft" ID="{B29996FF-E390-438B-B713-BD558AB8FE70}">
+							<ChildrenList>
+								<Action Name="" ID="{FF692D4B-46CA-49D4-B852-B4302800DC1E}" ShortID="823065989">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="MUSIC" ID="{84594DB3-B9B5-4254-A822-378A98C38271}" WorkUnitID="{AB119826-8BF1-47B8-846D-6E5945042E5D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
 				</Folder>
 				<Folder Name="UI" ID="{D333B733-7ABF-476B-AA75-018DB3C0F9DB}" ShortID="266426511">
 					<PropertyList>
