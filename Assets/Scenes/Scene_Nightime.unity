@@ -5020,6 +5020,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 11400000, guid: 8c8d2daba0f32624f91f23b63fe9055c, type: 2}
     - target: {fileID: 7897198225895669462, guid: 740d264a133d98243b5ba68ec86a9bce, type: 3}
+      propertyPath: ShootEvent.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: 9da5743851c082e48aa52ae817148fdc, type: 2}
+    - target: {fileID: 7897198225895669462, guid: 740d264a133d98243b5ba68ec86a9bce, type: 3}
       propertyPath: GrabPartEvent.WwiseObjectReference
       value: 
       objectReference: {fileID: 11400000, guid: 9123b5f1cf2aba546b6477bd47cc69e6, type: 2}

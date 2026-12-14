@@ -10,6 +10,7 @@ public class RobotAudioPlayer : MonoBehaviour
     public AK.Wwise.Event PushEvent;
     public AK.Wwise.Event SuperJumpChargeEvent;
     public AK.Wwise.Event GrabPartEvent;
+    public AK.Wwise.Event ShootEvent;
     //public AK.Wwise.Event PartEquippedEvent;
 
     //Los coments son para des-comentar cuando este agregado el busevent OnPartEquipped.
@@ -23,6 +24,7 @@ public class RobotAudioPlayer : MonoBehaviour
         EventBus.Subscribe<OnChargeStart>(PlaySuperJumpCharge);
         EventBus.Subscribe<OnPlayerStateChangeRequest>(StopPushOnStateChange);
         EventBus.Subscribe<OnPartGrabbed>(PlayGrabPartAudio);
+        EventBus.Subscribe<OnShoot>(PlayShootAudio);
         //EventBus.Subscribe<OnPartEquipped>(PlayEquipPartAudio);
     }
     private void OnDisable()
@@ -34,6 +36,7 @@ public class RobotAudioPlayer : MonoBehaviour
         EventBus.Unsubscribe<OnChargeStart>(PlaySuperJumpCharge);
         EventBus.Unsubscribe<OnPlayerStateChangeRequest>(StopPushOnStateChange);
         EventBus.Unsubscribe<OnPartGrabbed>(PlayGrabPartAudio);
+        EventBus.Unsubscribe<OnShoot>(PlayShootAudio);
         //EventBus.Unsubscribe<OnPartEquipped>(PlayEquipPartAudio);
 
         if (pushPlayingId != 0)
@@ -52,6 +55,11 @@ public class RobotAudioPlayer : MonoBehaviour
     {
         PartEquippedEvent.Post(gameObject);
     }*/
+
+    private void PlayShootAudio(in OnShoot context)
+    {
+        ShootEvent.Post(gameObject);
+    }
     private void PlayGrabPartAudio(in OnPartGrabbed context)
     {
         GrabPartEvent.Post(gameObject);
