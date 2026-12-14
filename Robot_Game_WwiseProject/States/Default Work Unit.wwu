@@ -5,6 +5,7 @@
 			<ChildrenList>
 				<StateGroup Name="MusicStateGroup" ID="{8BD70635-ED32-4DAF-AD7D-3AAB8DC6BE72}">
 					<ChildrenList>
+						<State Name="None" ID="{F573406C-272E-479C-850A-91AC2B85159F}"/>
 						<State Name="Intro" ID="{117878F9-D06A-4DC9-B026-10C332B35905}"/>
 						<State Name="Low" ID="{B4E75B81-E01A-4E43-8D16-6662EB5B86CD}"/>
 						<State Name="High" ID="{284CB64E-29C2-4DDB-9346-E24F407E9322}"/>

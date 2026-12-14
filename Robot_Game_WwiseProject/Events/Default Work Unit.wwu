@@ -172,6 +172,17 @@
 								</Action>
 							</ChildrenList>
 						</Event>
+						<Event Name="Play_ATERRIZA" ID="{C5E3E865-89B9-484F-B774-C050F3C850C8}">
+							<ChildrenList>
+								<Action Name="" ID="{A3B983C9-549A-48D3-8E12-16AA61CF4A4E}" ShortID="531394087">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ATERRIZA" ID="{59E9B9E0-2E31-46D3-AF7E-375EDA137CCA}" WorkUnitID="{AB119826-8BF1-47B8-846D-6E5945042E5D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
 					</ChildrenList>
 				</Folder>
 				<Folder Name="MUSICA" ID="{94979232-8203-4CF2-B76A-B786FAAE8265}" ShortID="87262433">
