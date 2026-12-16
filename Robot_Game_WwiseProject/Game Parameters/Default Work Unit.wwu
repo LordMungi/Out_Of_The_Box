@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{42DF1151-0DB2-4014-8575-582D1C889CED}" SchemaVersion="133">
 	<GameParameters>
-		<WorkUnit Name="Default Work Unit" ID="{42DF1151-0DB2-4014-8575-582D1C889CED}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{42DF1151-0DB2-4014-8575-582D1C889CED}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="Fall_Gain" ID="{4FEFAF35-4B64-49CE-A48C-55CB2C7A9FFF}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
 	</GameParameters>
 </WwiseDocument>

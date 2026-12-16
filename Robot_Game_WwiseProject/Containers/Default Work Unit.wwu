@@ -1835,13 +1835,6 @@
 							</ChildrenList>
 						</RandomSequenceContainer>
 						<RandomSequenceContainer Name="ATERRIZA" ID="{59E9B9E0-2E31-46D3-AF7E-375EDA137CCA}" ShortID="367389696">
-							<PropertyList>
-								<Property Name="Volume" Type="Real64">
-									<ValueList>
-										<Value>-6</Value>
-									</ValueList>
-								</Property>
-							</PropertyList>
 							<ReferenceList>
 								<Reference Name="Conversion">
 									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C56F060-2ED3-4840-AA3A-64B2CCB32EB1}"/>
@@ -1852,22 +1845,6 @@
 							</ReferenceList>
 							<ChildrenList>
 								<Sound Name="ATERRIZA_1" ID="{0976C2DF-0276-4C24-9662-E5D13CEA45BF}" ShortID="336470386">
-									<PropertyList>
-										<Property Name="Soundly:ActiveChannels" Type="string" Value="[]"/>
-										<Property Name="Soundly:FileID" Type="string" Value="SND151362"/>
-										<Property Name="Soundly:FileName" Type="string" Value="https://signing-274265463422.us-central1.run.app/?Type=GetFile&amp;SessionID=1797256449EHVXgrM50wchliUR_6-new&amp;File=soundlyeu2/1426367345Ff4sxqvM_wkFwG/SND151362/sfy_KGdlNvRrimxdBamIajHrTnXiPyeGYw"/>
-										<Property Name="Soundly:HandleStartTime" Type="string" Value="0"/>
-										<Property Name="Soundly:HandleStopTime" Type="string" Value="4.057708333333333"/>
-										<Property Name="Soundly:LibraryID" Type="string" Value="1426367345Ff4sxqvM_wkFwG"/>
-										<Property Name="Soundly:LibraryLocation" Type="string" Value="Cloud"/>
-										<Property Name="Soundly:PlaybackSpeed" Type="string" Value="1.0"/>
-										<Property Name="Soundly:ProcessList" Type="string" Value="[]"/>
-										<Property Name="Soundly:RenderedFileBitRate" Type="string" Value="3"/>
-										<Property Name="Soundly:RenderedFilePath" Type="string" Value="C:\Users\fagoa\Soundly Audio\Footsteps, Human, Jump, Land, Scuff, Wood SND151362.wav"/>
-										<Property Name="Soundly:RenderedFileSampleRate" Type="string" Value="96000"/>
-										<Property Name="Soundly:SelectionStartTime" Type="string" Value="0.09523809523809523"/>
-										<Property Name="Soundly:SelectionStopTime" Type="string" Value="0.19772256728778467"/>
-									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C56F060-2ED3-4840-AA3A-64B2CCB32EB1}"/>
@@ -1879,7 +1856,6 @@
 									<ChildrenList>
 										<AudioFileSource Name="Footsteps, Human, Jump, Land, Scuff, Wood SND151362" ID="{9B31536A-A129-4CDC-9DDB-87ED1EE0000B}">
 											<PropertyList>
-												<Property Name="Soundly:FileIDForAudioSource" Type="string" Value="SND151362"/>
 												<Property Name="TrimBegin" Type="Real64" Value="0.38645"/>
 												<Property Name="TrimEnd" Type="Real64" Value="0.8023"/>
 											</PropertyList>
@@ -1895,22 +1871,6 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="ATERRIZA_2" ID="{7A2929FF-4FD9-4AB6-9339-6567CDE470A2}" ShortID="994873762">
-									<PropertyList>
-										<Property Name="Soundly:ActiveChannels" Type="string" Value="[]"/>
-										<Property Name="Soundly:FileID" Type="string" Value="SND151362"/>
-										<Property Name="Soundly:FileName" Type="string" Value="https://signing-274265463422.us-central1.run.app/?Type=GetFile&amp;SessionID=1797256449EHVXgrM50wchliUR_6-new&amp;File=soundlyeu2/1426367345Ff4sxqvM_wkFwG/SND151362/sfy_KGdlNvRrimxdBamIajHrTnXiPyeGYw"/>
-										<Property Name="Soundly:HandleStartTime" Type="string" Value="0"/>
-										<Property Name="Soundly:HandleStopTime" Type="string" Value="4.057708333333333"/>
-										<Property Name="Soundly:LibraryID" Type="string" Value="1426367345Ff4sxqvM_wkFwG"/>
-										<Property Name="Soundly:LibraryLocation" Type="string" Value="Cloud"/>
-										<Property Name="Soundly:PlaybackSpeed" Type="string" Value="1.0"/>
-										<Property Name="Soundly:ProcessList" Type="string" Value="[]"/>
-										<Property Name="Soundly:RenderedFileBitRate" Type="string" Value="3"/>
-										<Property Name="Soundly:RenderedFilePath" Type="string" Value="C:\Users\fagoa\Soundly Audio\Footsteps, Human, Jump, Land, Scuff, Wood SND151362 1.wav"/>
-										<Property Name="Soundly:RenderedFileSampleRate" Type="string" Value="96000"/>
-										<Property Name="Soundly:SelectionStartTime" Type="string" Value="0.4575569358178054"/>
-										<Property Name="Soundly:SelectionStopTime" Type="string" Value="0.6169772256728778"/>
-									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C56F060-2ED3-4840-AA3A-64B2CCB32EB1}"/>
@@ -1922,7 +1882,6 @@
 									<ChildrenList>
 										<AudioFileSource Name="Footsteps, Human, Jump, Land, Scuff, Wood SND151362 1" ID="{641A334C-58A1-43BD-AEC6-30D69201DB0A}">
 											<PropertyList>
-												<Property Name="Soundly:FileIDForAudioSource" Type="string" Value="SND151362"/>
 												<Property Name="TrimBegin" Type="Real64" Value="1.85663"/>
 												<Property Name="TrimEnd" Type="Real64" Value="2.50351"/>
 											</PropertyList>
@@ -1938,22 +1897,6 @@
 									</ActiveSourceList>
 								</Sound>
 								<Sound Name="ATERRIZA_3" ID="{E4B9247C-AD20-4E7B-B955-1FB9ADC43F27}" ShortID="995179714">
-									<PropertyList>
-										<Property Name="Soundly:ActiveChannels" Type="string" Value="[]"/>
-										<Property Name="Soundly:FileID" Type="string" Value="SND151362"/>
-										<Property Name="Soundly:FileName" Type="string" Value="https://signing-274265463422.us-central1.run.app/?Type=GetFile&amp;SessionID=1797256449EHVXgrM50wchliUR_6-new&amp;File=soundlyeu2/1426367345Ff4sxqvM_wkFwG/SND151362/sfy_KGdlNvRrimxdBamIajHrTnXiPyeGYw"/>
-										<Property Name="Soundly:HandleStartTime" Type="string" Value="0"/>
-										<Property Name="Soundly:HandleStopTime" Type="string" Value="4.057708333333333"/>
-										<Property Name="Soundly:LibraryID" Type="string" Value="1426367345Ff4sxqvM_wkFwG"/>
-										<Property Name="Soundly:LibraryLocation" Type="string" Value="Cloud"/>
-										<Property Name="Soundly:PlaybackSpeed" Type="string" Value="1.0"/>
-										<Property Name="Soundly:ProcessList" Type="string" Value="[]"/>
-										<Property Name="Soundly:RenderedFileBitRate" Type="string" Value="3"/>
-										<Property Name="Soundly:RenderedFilePath" Type="string" Value="C:\Users\fagoa\Soundly Audio\Footsteps, Human, Jump, Land, Scuff, Wood SND151362 2.wav"/>
-										<Property Name="Soundly:RenderedFileSampleRate" Type="string" Value="96000"/>
-										<Property Name="Soundly:SelectionStartTime" Type="string" Value="0.7991718426501035"/>
-										<Property Name="Soundly:SelectionStopTime" Type="string" Value="0.9420289855072463"/>
-									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
 											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9C56F060-2ED3-4840-AA3A-64B2CCB32EB1}"/>
@@ -1965,7 +1908,6 @@
 									<ChildrenList>
 										<AudioFileSource Name="Footsteps, Human, Jump, Land, Scuff, Wood SND151362 2" ID="{BA64012B-6DE6-46C7-9607-EA04BDF1AF16}">
 											<PropertyList>
-												<Property Name="Soundly:FileIDForAudioSource" Type="string" Value="SND151362"/>
 												<Property Name="TrimBegin" Type="Real64" Value="3.24281"/>
 												<Property Name="TrimEnd" Type="Real64" Value="3.82248"/>
 											</PropertyList>
@@ -1981,6 +1923,46 @@
 									</ActiveSourceList>
 								</Sound>
 							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<RTPC Name="" ID="{5812DC3C-A334-4FC7-8930-0C72145F6D51}" ShortID="211390956">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="Volume"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="Fall_Gain" ID="{4FEFAF35-4B64-49CE-A48C-55CB2C7A9FFF}" WorkUnitID="{42DF1151-0DB2-4014-8575-582D1C889CED}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{5CD3A653-DCA3-49AE-B39E-5ACA6CD8C0D3}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="3"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>-200</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>50.15974</XPos>
+																<YPos>-8.01005</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>100</XPos>
+																<YPos>0</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+								</ObjectList>
+							</ObjectLists>
 						</RandomSequenceContainer>
 					</ChildrenList>
 				</Folder>
@@ -2505,6 +2487,25 @@
 												<TransitionObjectRef Name="HighEnd" ID="{97D2C4DF-041D-43DD-91BE-D66A52BB10FD}" WorkUnitID="{AB119826-8BF1-47B8-846D-6E5945042E5D}"/>
 											</TransitionInfo>
 										</MusicTransition>
+										<MusicTransition Name="Transition" ID="{5C872046-EA28-4425-83F5-22285433098A}">
+											<PropertyList>
+												<Property Name="DestinationContextType" Type="int16" Value="2"/>
+												<Property Name="ExitSourceAt" Type="int16" Value="5"/>
+												<Property Name="SourceContextType" Type="int16" Value="2"/>
+												<Property Name="UseTransitionObject" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="DestinationContextObject">
+													<ObjectRef Name="High" ID="{24B84DF4-DF3C-4BEF-9581-9F6B4C7BB272}" WorkUnitID="{AB119826-8BF1-47B8-846D-6E5945042E5D}"/>
+												</Reference>
+												<Reference Name="SourceContextObject">
+													<ObjectRef Name="Verse - 2" ID="{BEAFD886-C7B2-4420-9652-1A46997B62F7}" WorkUnitID="{AB119826-8BF1-47B8-846D-6E5945042E5D}"/>
+												</Reference>
+											</ReferenceList>
+											<TransitionInfo>
+												<TransitionObjectRef Name="Verse 2 - Mod" ID="{7862887B-E674-4F76-B7D7-94112FBAF3B3}" WorkUnitID="{AB119826-8BF1-47B8-846D-6E5945042E5D}"/>
+											</TransitionInfo>
+										</MusicTransition>
 									</ChildrenList>
 									<TransitionInfo/>
 								</MusicTransition>
@@ -2808,6 +2809,12 @@
 												<PropertyList>
 													<Property Name="CueType" Type="int16" Value="1"/>
 													<Property Name="TimeMs" Type="Real64" Value="21500"/>
+												</PropertyList>
+											</MusicCue>
+											<MusicCue Name="" ID="{6E3C5DF0-31BD-442F-B5FB-D71723EBD629}">
+												<PropertyList>
+													<Property Name="CueType" Type="int16" Value="2"/>
+													<Property Name="TimeMs" Type="Real64" Value="21499.997"/>
 												</PropertyList>
 											</MusicCue>
 										</ObjectList>
